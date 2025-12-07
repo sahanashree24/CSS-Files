@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .circle {
+            width: 100px;
+            height: 100px;
+            background-image: linear-gradient(to top right,orange,teal,deeppink);
+            border-radius: 50%;
+            animation-name:cir-anim;
+            animation-duration: 3s;
+            animation-timing-function: linear;
+            animation-delay: 0;
+            animation-iteration-count: infinite;
+        }
+
+        .norm {animation-direction: normal;}
+        .rev {animation-direction: reverse;}
+        .alt {animation-direction: alternate;}
+        .alt-rev{animation-direction: alternate-reverse;}
+
+        @keyframes cir-anim {
+            0% {
+                transform:rotate(0deg);
+            }
+
+            100% {
+                transform:rotate(360deg);
+            }
+        }
+    </style>
+</head>
+<body>
+    <h1>animation-direction</h1>
+
+    <h4>Normal Direction</h4>
+    <div class="circle norm"></div>
+
+    <h4>Reverse Direction</h4>
+    <div class="circle rev"></div>
+
+    <h4>Alternate Direction</h4>
+    <div class="circle alt"></div>
+
+    <h4>alternate-reverse Direction</h4>
+    <div class="circle alt-rev"></div>
+</body>
+</html>

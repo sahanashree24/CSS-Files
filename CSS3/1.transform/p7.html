@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            width: 100%;
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            flex-direction: column;
+        }
+
+        img {
+            width: 100px;
+            height: 100px;
+            margin-top: 100px;
+            transition: all 3s;
+            perspective: preserve-3d;
+            perspective-origin: 50% 50%;
+        }
+
+        img:hover {
+            transform: scale3d(2,3,2) rotate(40deg);
+            box-shadow: 3px 5px 10px rgba(255, 0, 0, 0.4);
+        }
+    </style>
+</head>
+<body>
+    <h1>scale3d</h1>
+    <img src="https://picsum.photos/id/196/400/400" alt="no pic">
+</body>
+</html>

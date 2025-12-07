@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+         x {
+            box-sizing: border-box;
+    }
+
+    body {
+        width: 100%;
+        height: 100vh;
+        overflow-x: hidden;
+        margin:0;
+        padding: 0;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background-color: #222;
+    }
+
+    .wrapper{
+
+        position: absolute;
+        left: 50%;
+        top: 50%;
+        transform: translate(-50%,-50%);
+        font-size: 5rem;
+        color: #fff;
+    }
+
+    .wrapper span {
+        letter-spacing: 8px;
+        line-height: 100%;
+        position: relative;
+        mix-blend-mode: difference;
+       
+    }
+    .wrapper::before {
+        content:"";
+        position: absolute;
+        top:0;
+        left:0;
+        width: 100px;
+        height: 100%;
+        background-color: #fff;
+        z-index: -1;
+        animation: move 4s linear infinite;
+    }
+
+    @keyframes move {
+        0%,100% {
+            left:0;
+
+        }
+
+        50% {
+            left: calc(100% - 100px)
+            
+        }
+        
+    }
+
+    </style>
+   
+</head>
+<body>
+    <div class="wrapper">
+        <span>Loading...</span>
+    </div>
+</body>
+</html>

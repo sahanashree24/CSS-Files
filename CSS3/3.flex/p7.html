@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            box-sizing: border-box;
+        }
+
+        body {
+            margin:0;
+            padding:0;
+            width: 100%;
+            height: 100vh;
+            overflow-x: hidden;
+
+        }
+
+        .tp,
+        .ft{
+            height: 100px;
+            width: 100%;
+            background-color: aqua;
+            text-align: center;
+
+        }
+
+        .container {
+            display: flex;
+            height: 100%;
+        }
+
+        .right,
+        .left{
+            width: 10%;
+            background-color: gold;
+        }
+        .center {
+            background-color: orangered;
+            width: 100%;
+        }
+    </style>
+</head>
+<body>
+    <header class="tp">Heading Section</header>
+
+    <div class="container">
+        <aside class="right">Right Sidebar</aside>
+        <div class="center">Center Block</div>
+        <aside class="left">Left Block</aside>
+    </div>
+
+    <footer class="ft">Footer</footer>
+</body>
+</html>

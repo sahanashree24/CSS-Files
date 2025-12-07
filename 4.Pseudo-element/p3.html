@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #alert::backdrop {
+            /* background-image: linear-gradient(to top right,skyblue,orange); */
+            background-image: url('https://picsum.photos/1200/800');
+        }
+    </style>
+</head>
+<body>
+    <h1>::Backdrop</h1>
+
+    <Button id="shBtn">show dialog</Button>
+    
+
+    <dialog id="alert">
+        <button id="clsBtn">close</button>
+        <h1>Welcome to alert Dialog</h1>
+    </dialog>
+
+    <script>
+        let sBtn=document.getElementById("shBtn");
+        let cBtn=document.getElementById("clsBtn");
+        let dBox=document.getElementById("alert");
+
+
+        sBtn.addEventListener("click",function(){
+            dBox.showModal();//with backdrop
+        });
+
+        cBtn.addEventListener("click",function(){
+            dBox.close();
+        });
+
+    </script>
+</body>
+</html>

@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        p {
+            width: 50%;
+            background-color: orange;
+            color: #fff;
+            padding: 20px;
+            margin: 10px;
+            transition-property: all;
+            transition-duration: 3s;
+            /* transition-delay: 4s; */
+        }
+
+        p:hover {
+            width: 10%;
+             background-color: blue;
+        }
+
+        .t1 {
+            transition-timing-function: ease;
+        }
+        .t2{
+            transition-timing-function: ease-in;
+        }
+        .t3{
+            transition-timing-function: ease-out;
+
+        }
+        .t4{
+            transition-timing-function: ease-in-out;
+
+        }
+        .t5{
+            transition-timing-function: linear;
+
+        }
+        .t6{
+            transition-timing-function: steps(5);
+
+        }
+        .t7{
+            transition-timing-function: cubic-bezier(0.075, 0.82, 0.165, 1);
+
+        }
+            
+            
+
+        
+    </style>
+</head>
+<body>
+    <h1>Transition (executes on mouse hover)</h1>
+    <!-- Transition -->
+         <!-- transition-delay -->
+         <!-- transition-timing-function -->
+              <!-- ease,ease-in,ease-out,ease-in-out,linear,step,cubic-bazier -->
+         <!-- transition-duration -->
+
+
+    <div class="container"></div>
+    <p class="t1">Ease-effect</p>
+    <p class="t2">Ease-in-effect</p>
+    <p class="t3">Ease-out-effect</p>
+    <p class="t4">Ease-in-outeffect</p>
+    <p class="t5">Linear-effect</p>
+    <p class="t6">Step-effect</p>
+    <p class="t7">Custom-effect</p>
+
+
+
+
+</body>
+</html>

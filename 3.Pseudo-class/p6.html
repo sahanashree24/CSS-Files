@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        input[type="radio"]:default {
+            border: none;
+            outline: 2px solid red;
+        }
+
+        input[type="checkbox"]:default {
+            border: none;
+            outline: 2px solid red;
+        }
+        input[type="radio"]:checked {
+            border: none;
+            outline: 2px solid green;
+        }
+        input[type="checkbox"]:checked {
+            border: none;
+            outline: 2px solid green;
+        }
+
+    </style>
+</head>
+<body>
+    <h1>Check Box and Radio Buttons</h1>
+    <form action="">
+       <div>
+        <label for="gender">Choose Gender</label>
+        <input type="radio" name="gender" id="gender" value="male">Male
+        <input type="radio" name="gender" id="gender" value="female" checked>Female
+        <input type="radio" name="gender" id="gender" value="trans">transgender
+
+       </div>
+
+ </form>
+
+ <hr>
+ <form action="">
+    <div>
+     <label for="gender">Choose Technologies</label>
+     <input type="checkbox" name="first" id="first" value="html">HTML
+     <input type="checkbox" name="sec" id="second" value="css" checked>css
+     <input type="checkbox" name="thirdr" id="third" value="js">java script
+
+    </div>
+</form>
+    
+
+</body>
+</html>

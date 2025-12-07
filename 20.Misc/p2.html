@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        button {
+            cursor: pointer;
+        }
+
+        .container {
+            width: 100%;
+            height: 100%;
+            padding: 20px;
+
+        }
+
+        .container div {
+            height: 100px;
+            width: 200px;
+            background-color: teal;
+            color: #fff;
+            padding: 10px;
+            margin: 10px;
+
+        }
+
+        .b1 {cursor: help;}
+        .b2 {cursor: wait;}
+        .b3 {cursor: crosshair;}
+        .b4 {cursor: not-allowed;}
+        .b5 {cursor: zoom-in;}
+        .b6 {cursor: grab;}
+        .b7 {cursor: zoom-out;}
+        .b8 {cursor: ne-resize;}
+    </style>
+</head>
+<body>
+    <h1>cursor</h1>
+    <button>Click Me</button>
+
+    <hr>
+
+    <a href="#">click on link</a>
+
+    <hr>
+
+    <div class="container">
+        <div class="b1">help</div>
+        <div class="b2">wait</div>
+        <div class="b3">crosshair</div>
+        <div class="b4">not-allowed</div>
+        <div class="b5">zoom-in</div>
+        <div class="b6">grab</div>
+        <div class="b7">zoom-out</div>
+        <div class="b8">ne-resize</div>
+
+        <!-- 
+                cursor_type             values
+            1.  General                 auto,default
+            2.  Links                   context-menu,help,pointer,progress,wait
+            3.  Selection               cell,cross-hair,text,vertical-text
+            4.  drag&drop               alias,copy,move,no-drop,not-allowed,grab,grabbing
+            5.  resize&scroll           all-scroll,col-resize,rowresize,n-resize,e-resize,s-resize
+                                        w-resize,ne-resize,nw,se,swew,ns,nsew-resize 
+            6.  zooming                 zoom-in,zoom-out     
+        -->
+    </div>
+</body>
+</html>

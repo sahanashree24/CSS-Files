@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            width: 100%;
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            flex-direction: column;
+        }
+         div {
+            width: 100px;
+            height: 100px;
+            margin:20px;
+            background-color: rebeccapurple;
+            color: #fff;
+            transition: all 3s;
+        }
+        
+        .b1:hover {
+            transform:rotate(90deg);
+        }
+        .b2:hover {
+            transform:rotateX(120deg);
+        }
+        .b3:hover {
+            transform:rotateY(60deg);
+        }
+    </style>
+</head>
+<body>
+    <h1>Transform</h1>
+    <h3>Rotate</h3>
+
+    <div class="b1">block-1</div>
+    <div class="b2">block-2</div>
+    <div class="b3">block-3</div>
+    
+</body>
+</html>

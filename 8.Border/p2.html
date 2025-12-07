@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        div {
+            width: 300px;
+            height: 200px;
+            border-color: orange;
+            border-width: 1em;
+            margin: 20px;
+            padding: 10px;
+            background-color: #ccc;
+        }
+
+        .b1{
+            border-block: solid;
+            writing-mode: horizontal-tb;
+        }
+
+        .b2{
+            border-block: dashed red;
+            writing-mode: vertical-rl;
+        }
+
+        .b3{
+            border-block: 16px solid slateblue;
+            writing-mode: horizontal-tb;
+            direction: ltr;
+        }
+    </style>
+</head>
+<body>
+    <h1>border-block</h1>
+    <section class="container">
+        <div class="b1">Lorem ipsum dolor sit amet consectetur adipisicing elit. A doloribus quisquam cupiditate sunt veniam ea, modi tempore odio suscipit eligendi reprehenderit adipisci omnis officia odit hic iste voluptate impedit maiores?</div>
+
+        <div class="b2">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Quis fugit beatae repellat delectus minus corrupti sint iure expedita nihil excepturi magnam, quos et, architecto dolor optio saepe. Iste, minus officia?</div>
+
+        <div class="b3">Lorem ipsum dolor sit amet consectetur adipisicing elit. A doloribus quisquam cupiditate sunt veniam ea, modi tempore odio suscipit eligendi reprehenderit adipisci omnis officia odit hic iste voluptate impedit maiores?</div>
+
+    </section>
+</body>
+</html>

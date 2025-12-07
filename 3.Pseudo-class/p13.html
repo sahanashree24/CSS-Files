@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        section div:first-of-type{
+            background-color: green;
+            width: 100px;
+        }
+
+        section div:last-of-type{
+            background-color: orange;
+            width: 100px;
+        }
+
+        section div:nth-of-type(3){
+            background-color: slateblue;
+            width: 100px;
+        }
+
+        /* 
+         child                                                                type
+         targeted element must be                                             targeted element need not to be                                   
+         immediate child element                                              immediate child element
+         
+        */
+    </style>
+</head>
+<body>
+    <h1>:first-of-type, :last-of-type,:nth-of-type()</h1>
+    <section>
+        <p>First para</p>
+        <div>block-1</div>
+        <div>block-2</div>
+        <div>block-3</div>
+        <div>block-4</div>
+    </section>
+</body>
+</html>

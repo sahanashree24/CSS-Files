@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        button {
+
+            padding: 10px 12px;
+            border: none;
+            cursor: pointer;
+        }
+        button.link {
+            background-color: slateblue;
+            color: #fff;
+        }
+    </style>
+</head>
+<body>
+    <h1>Compound Selectors</h1>
+
+    <div>
+        <h1>Sample title</h1>
+        <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Quos autem saepe libero maxime obcaecati velit doloribus corrupti nihil id accusantium illo maiores praesentium, nobis, minima quam nemo similique? In, impedit.</p>
+        <button>Click me</button>
+    </div>
+    <div>
+        <a href="#" class="link">Click Me</a>
+    </div>
+
+    <script>
+        var btn = document.querySelector("button")
+            btn.addEventListener("click",function() {
+            console.log("btn clicked")
+            btn.classList.toggle("link")
+        })
+    </script>
+</body>
+</html>

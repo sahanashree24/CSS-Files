@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container-1,.container-2 {
+            background: blue;
+            padding: 20px;
+            width: 500px;
+        }
+        .card-1,.card-2{
+            width: 200px;
+            background-color: orange;
+            padding: 20px;
+        }
+        .card-1~p{
+            background-color: grey;
+            padding: 10px;
+        }
+        .card-2+p{
+            background-color: grey;
+            padding: 10px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Genral Siblings (~)</h1>
+    <section class="container-1">
+        <div class="card-1">
+            <h1>Card-title-1</h1>
+            <p>paragraph-1</p>
+        </div>
+        <p>para-1</p>
+        <p>para-2</p>
+        <p>para-3</p>
+    </section>
+    <h1> Adjacent sibling(+)</h1>
+    <section class="container-2">
+        <div class="card-2">
+            <h1>Card-title-2</h1>
+            <p>paragraph</p>
+        </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        
+        <p>para-1</p>
+        <p>para-2</p>
+        <p>para-3</p>
+    </section>
+</body>
+</html>

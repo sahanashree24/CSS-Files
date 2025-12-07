@@ -1,0 +1,58 @@
+@import url('https//fonts.googleapis.com/css2family=Poppins&display=swap');
+
+* {
+    box-sizing: border-box;
+    font-family:"Poppins",Sans-serif;
+
+
+}
+
+body {
+    width: 100%;
+    height: 100vh;
+    overflow-x: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.keyboard{
+    width:400px;
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    grid-template-rows: repeat(5,1fr);
+    grid-gap:10px;
+
+}
+
+.keyboard button {
+    border:none;
+    padding: 12px 14px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    font-size: 1.4rem;
+    border-radius: 8px;
+    background-color: #555;
+    color: #fff;
+    transition: 0.4s;
+
+}
+
+button:nth-child(8) {
+    grid-row: span 2;
+}
+
+button:nth-child(15) {
+    grid-row: span 2;
+}
+
+button:nth-child(16) {
+    grid-row: span 2;
+}
+
+button:hover {
+    background-color: orange;
+}

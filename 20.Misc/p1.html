@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container {
+            width:300px;
+            height:300px;
+            background-color: rgba(0,0,0,1);
+            padding: 20px;
+            position: relative;
+            
+
+        }
+        .bx1 {
+            width: 300px;
+            height: 300px;
+            background-color: rgba(255,0,0,0.5);
+            z-index: 2;
+            position: absolute;
+            top:0;
+            left: 100px;
+        }
+
+        .bx2 {
+            width: 300px;
+            height: 300px;
+            background-color: rgba(45,65,125,1);
+            z-index: 1;
+            margin: 10px;
+            position: absolute;
+            top:0;
+        }
+
+        .bx3 {
+            width: 300px;
+            height: 300px;
+            background-color: rgb(15, 215, 95);
+            z-index: 1;
+            margin: 10px;
+            position: absolute;
+            top:0;
+            left: 120px;
+        }
+
+        
+    </style>
+</head>
+<body>
+    <h1>z-index</h1>
+
+    <section class="container">
+        <div class="bx1"></div>
+        <div class="bx2"></div>
+        <div class="bx3"> </div>         
+            
+       
+    </section>
+</body>
+</html>

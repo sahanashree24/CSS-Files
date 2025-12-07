@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        section[title] {
+            background-color: red;
+            padding: 10px;
+
+        }
+
+        div[title="block"]{
+            color:#fff;
+            background-color: slateblue;
+            width:50%;
+            padding: 10px;
+        }
+
+        /* [attr~=value] targets indivial value.*/
+        .box-1 ul li[class~="btn"]{
+            color:orangered;
+            font-size: 1.2rem;
+            background-color: skyblue;
+            padding: 10px;
+            margin: 5px;
+
+        }
+
+        /* [attr$=value] target value must present at ending position */
+        .box-2 ul li[class$="btn"]{
+            color:orangered;
+            font-size: 1.2rem;
+            background-color: skyblue;
+            padding: 10px;
+            margin: 5px;
+
+        }
+
+        /* [attr*=value] targets any position */
+        .box-3 ul li[class*="btn"]{
+            color:orangered;
+            font-size: 1.2rem;
+            background-color: skyblue;
+            padding: 10px;
+            margin: 5px;
+
+        }
+
+        /* [attr^=value]targets value must present at beginning position */
+        .box-4 ul li[class^="btn"]{
+            color:orangered;
+            font-size: 1.2rem;
+            background-color: skyblue;
+            padding: 10px;
+            margin: 5px;
+
+        }
+    </style>
+</head>
+<body>
+    <h1>Attribute Selector</h1>
+    <!-- [attr],[attr-value][attr~value],[attr^value],[attr$value],[attr*=value] -->
+     
+     <div title="block">
+        <h1>Welcome to attribute selectorr</h1>
+     </div>
+     <hr>
+
+     <section title="box">
+        <h1>section block</h1>
+
+     </section>
+     <hr>
+     <h2>[attr~=value]</h2>
+     <section class="box-1">
+        <ul>
+            <li class="btn">item-1 </li>
+            <li class="btn sum">item-2 </li>
+            <li class="login-btn">item-3 </li>
+            <li class="logout btn">item-4 </li>
+            <li class="btn-link">item-5 </li>
+            <li class="alert btn">item-6 </li>
+            <li>item-7 </li>
+        </ul>
+
+     </section>
+   
+     <hr>
+     <h2>[attr$=value]</h2>
+     <section class="box-2">
+        <ul>
+            <li class="btn">item-1 </li>
+            <li class="btn sum">item-2 </li>
+            <li class="login-btn">item-3 </li>
+            <li class="logout btn">item-4 </li>
+            <li class="btn-link">item-5 </li>
+            <li class="alert btn">item-6 </li>
+            <li>item-7 </li>
+        </ul>
+
+    <hr>
+     <h2>[attr*=value]</h2>
+     <section class="box-3">
+        <ul>
+            <li class="btn">item-1 </li>
+            <li class="btn sum">item-2 </li>
+            <li class="login-btn">item-3 </li>
+            <li class="logout btn">item-4 </li>
+            <li class="btn-link">item-5 </li>
+            <li class="alert btn">item-6 </li>
+            <li>item-7 </li>
+        </ul>
+
+    <hr>
+     <h2>[attr^value]</h2>
+     <section class="box-4">
+        <ul>
+            <li class="btn">item-1 </li>
+            <li class="btn sum">item-2 </li>
+            <li class="login-btn">item-3 </li>
+            <li class="logout btn">item-4 </li>
+            <li class="btn-link">item-5 </li>
+            <li class="alert btn">item-6 </li>
+            <li>item-7 </li>
+        </ul>
+
+</body>
+</html>

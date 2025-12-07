@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            width: 100%;
+            padding: 0;
+            margin: 0;
+            overflow-x: hidden;
+        }
+
+        .container {
+            background-color: #999;
+            padding: 20px;
+        }
+
+        div{
+            background-color: teal;
+            margin:10px;
+            padding: 10px;
+            color: #fff;
+        }
+    </style>
+</head>
+<body>
+    <section class="container">
+        <div>First</div>
+        <div>Second</div>
+        <div>Third</div>
+
+    </section>
+    <hr>
+    <select name="disp" id="disp">
+        <option value="null">Choose display value</option>
+        <option>block</option>
+        <option>inline-block</option>
+        <option>flex</option>
+        <option>inline-flex</option>
+        <option>grid</option>
+        <option>inline-grid</option>
+        <option>none</option>
+        <option>table</option>
+        <option>list-item</option>
+    </select>
+
+    <script>
+        var sEl=document.querySelector("#disp")
+        var blk=document.querySelector(".container")
+
+        sEl.addEventListener("change",function() {
+            blk.style.display=sEl.value;
+            console.log('seleted value =',sEl.value)
+        })
+    </script>
+</body>
+</html>

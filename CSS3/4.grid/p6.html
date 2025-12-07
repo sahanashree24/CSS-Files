@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            width: 100%;
+            height: 100%;
+            margin:0;
+            padding: 0;
+            overflow-x: hidden;
+            display: grid;
+            grid-template-areas: "tph tph tph" "lsd cnt rsd" "ft ft ft";
+            grid-template-columns: 10% 1fr 10%;
+            grid-template-rows: 50px 1fr 50px;
+            text-align: center;
+            color: #fff;
+
+        }
+
+        .hd {background-color: teal;}
+        .ft {background-color: #222;}
+        .left,.right {
+            background-color: orange;
+        }
+
+        .hd {grid-area: tph;}
+        .left {grid-area: lsd;}
+        .right {grid-area: rsd;}
+        .container {grid-area: cnt;}
+        .ft {grid-area: ft;}
+
+    </style>
+</head>
+<body>
+    <!-- grid-template-area and grid-area -->
+
+    <header class="hd">
+        <h3>Heading Section</h3>
+    </header>
+
+    <aside class="left">
+        <p>Left side</p>
+    </aside>
+
+    <div class="container">
+        <h3>Body Section</h3>
+    </div>
+
+    <aside class="right">
+        <p>Right side</p>
+    </aside>
+
+    <footer class="ft">
+        <p>All rights Reserved &copy; <strong>2024</strong></p>
+
+    </footer>
+
+
+</body>
+</html>

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        div {
+            width: 140px;
+            height: 100px;
+            border: 2px solid grey;
+            margin: 10px;
+        }
+
+        .b1 {
+            overflow: hidden;
+        }
+
+        .b2 {
+            overflow: scroll;
+            /* mandatory scroll is enabled */
+        }
+
+        .b3 {
+            overflow-x: scroll;
+            overflow-y: scroll;
+        }
+
+        .b4 {
+            overflow: auto;
+            /* scroll enables only if content is exceed the limit of container */
+        }
+    </style>
+</head>
+<body>
+    <h1>overflow</h1>
+
+    <div class="b1">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Autem nam eveniet amet fugiat omnis asperiores saepe. Fuga error temporibus, nobis in architecto at enim cupiditate officiis dolores qui soluta voluptates.
+
+    </div>
+
+    <div class="b2">
+        Loremipsumdolorsitametconsecteturadipisicingelit. Autem nam eveniet amet fugiat omnis asperiores saepe. Fuga error temporibus, nobis in architecto at enim cupiditate officiis dolores qui soluta voluptates.
+
+    </div>
+
+    <div class="b3">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit.  Loremipsumdolorsitametconsecteturadipisicingelit.Autem nam eveniet amet fugiat omnis asperiores saepe. Fuga error temporibus, nobis in architecto at enim cupiditate officiis dolores qui soluta voluptates.
+
+    </div>
+
+    <div class="b4">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Autem nam eveniet amet fugiat omnis asperiores saepe. Fuga error temporibus, nobis in architecto at enim cupiditate officiis dolores qui soluta voluptates.
+
+    </div>
+</body>
+</html>

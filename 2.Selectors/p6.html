@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container-1,.container-2{
+            height: 80vh;
+            width: 100%;
+            background-color: grey;
+        }
+        /* decendant */
+        .container-1.card{
+            border: 2px solid #222;
+            width:200px;
+            height:200px;
+            padding: 20px;
+        }
+        /* first immediate child */
+        .container-2  .card{
+            border: 2px solid #222;
+            width:200px;
+            height:200px;
+            padding: 20px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Decendant and child combinator</h1>
+    <section class="container-1">
+        <div class="card">
+            <h3>First Card</h3>
+            <div class="card">
+                <h3>Child Card</h3>
+                <div class="card">
+                    <h3>Grand Child card</h3>
+
+                </div>
+            </div>
+       </div>
+    </section>
+    <hr>
+
+    <h1>Child combinator</h1>
+    <section class="container-2">
+        
+        <div class="card">
+            <h3>First Card</h3>
+            <div class="card">
+                <h3>Child Card</h3>
+                <div class="card">
+                    <h3>Grand Child card</h3>
+
+                </div>
+            </div>
+       </div>
+    </section>
+
+
+</body>
+</html>

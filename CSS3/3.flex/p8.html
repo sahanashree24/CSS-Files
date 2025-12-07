@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            width: 100%;
+            height: 100vh;
+            overflow-x: hidden;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            height: auto;
+            width: 100%;
+            background-color: slateblue
+        }
+
+        nav {
+            width:80%;
+            margin: auto;
+            height: 60px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+
+        }
+
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            transition: all 0.5s;
+        }
+
+        nav.logo {
+            font-size: 2rem;
+        }
+
+        nav.menu-links a{
+            /* background-color: black; */
+            padding: 10px 12px;
+        }
+
+        nav a:hover:not(.logo) {
+            background-color: #222;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav class="menu">
+            <a href="#" class="logo">Logo</a>
+            <div class="menu-links">
+                <a href="#">Home</a>
+                <a href="#">About</a>
+                <a href="#">Product</a>
+                <a href="#">Contacts</a>
+            </div>
+        </nav>
+    </header>
+</body>
+</html>

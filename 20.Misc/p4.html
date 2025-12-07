@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .content {
+            width: 80%;
+            margin:auto;
+            border:1px solid #ccc;
+            counter-reset: ch;
+            padding: 10px;
+
+        }
+
+        h2::before {
+            counter-increment: ch;
+            content: counter(ch)".";
+            color: green;
+        }
+
+        h2 {
+            counter-reset: tp;
+
+        }
+
+        h4::before {
+            counter-increment: tp;
+            content: counter(ch) "." counter(tp) " ";
+            color: rgb(243, 153, 18);
+            margin-left: 20px;
+        }
+
+        h4 {
+            counter-reset: sb;
+        }
+
+        p::before {
+            counter-increment: sb;
+            content: counter(ch) "." counter(tp) "." counter(sb) " ";
+            margin-left: 40px;
+            color: rebeccapurple;
+             
+        }
+        
+    </style>
+</head>
+<body>
+    <h1>Counters</h1>
+    <div class="content">
+        <h2>HTML</h2>
+            <h4>Header Elements</h4>
+                <p>h1-h6</p>
+            <h4>semantic elements</h4>
+                <p>block elements div,main,section,article</p>
+                <p>layout elements header,footer,nav,aside</p>
+                  
+        <h2>CSS</h2>
+            <h4>Selectors</h4>
+                <p>Universal</p>
+                <p>Group</p>
+                <p>Siblings</p>
+                <p>Attributes</p>
+        <h2>JAVASCRIPT</h2>
+            <h4>Variables</h4>
+                <p>Primitive</p>
+                <p>Non-primitive</p>
+        <h2>React JS</h2>
+    </div>
+</body>
+</html>

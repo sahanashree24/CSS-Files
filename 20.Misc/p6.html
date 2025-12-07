@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .example {
+            font-size: 2rem;
+            padding: 0px 10px;
+            margin-left: 10px;
+            line-height: 3;
+            background: linear-gradient(to bottom right,gold,green);
+            border-radius: 1rem;
+            box-shadow: 4px 3px 4px 0px deeppink;
+            box-decoration-break: slice;
+            /* slice,clone standard */
+            -webkit-box-decoration-break:clone;
+            /* chrome&edge */
+            -moz-box-decoration-break:clone;
+            /* firefox */
+            -o-box-decoration-break:clone;
+            /* opera */
+
+        }
+    </style>
+</head>
+<body>
+    <h1>box-decoration-break</h1>
+
+    <p>
+        <span class="example">Welcome to <br>the css <br> box propery</span>
+    </p>
+</body>
+</html>
